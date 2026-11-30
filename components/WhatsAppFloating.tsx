@@ -4,7 +4,7 @@ import { usePathname } from "next/navigation";
 import { useSliderNav } from "./SliderNavContext";
 
 const WHATSAPP_E164_DEFAULT = "91 80888 13665";
-const WHATSAPP_E164_BIM_MEP = "91 72044 90143";
+const WHATSAPP_E164_BIM_MEP = "+91 84314 93228";
 const DEFAULT_MESSAGE =
   "Hello — I'd like to enquire about your services at Imperial Associates.";
 

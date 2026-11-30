@@ -40,8 +40,8 @@ export default function Footer() {
               </a>
             </p>
             <p className="site-footer__text">
-              <a href="tel:+917204490143" className="site-footer__link">
-                +91 7204490143
+              <a href="tel:+918431493228" className="site-footer__link">
+                +91 84314 93228
               </a>
             </p>
           </div>
